@@ -1,0 +1,6 @@
+{
+  "name": "SafeSite AI",
+  "description": "AI-Powered Worker Safety and PPE Compliance Monitoring using YOLOv11 real-time object detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
